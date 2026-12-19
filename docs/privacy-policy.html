@@ -14,6 +14,16 @@
   h2 { color:var(--purple); margin-top:32px; }
   .card { background:#fff; border-radius:20px; padding:20px 24px; box-shadow:0 6px 20px #29243a14; }
   a { color:var(--purple); }
+  @page { margin: 0; }
+  @media print {
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-shadow: none !important; }
+    html, body { background: var(--bg); font-size: 14px; }
+    header { padding: 32px 24px; }
+    header img { width: 80px; height: 80px; }
+    main { padding: 20px 40px 32px; }
+    h2 { margin-top: 20px; break-after: avoid; }
+    .card { border: 2px solid #7B4DFF33; break-inside: avoid; }
+  }
 </style>
 </head>
 <body>

@@ -58,6 +58,7 @@ ant,puzzle,pixel,food,color,sort,logic,brain,casual,offline,match,colony,picnic,
 
 ## Links
 - **Privacy policy:** https://sameer348.github.io/FOOD-HUNT-GAME/privacy-policy.html
+- **Privacy policy (PDF):** https://sameer348.github.io/FOOD-HUNT-GAME/privacy-policy.pdf
 - **Support / marketing URL:** https://sameer348.github.io/FOOD-HUNT-GAME/
 - **Support email:** jaanzunair18@gmail.com
 

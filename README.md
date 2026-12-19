@@ -32,7 +32,7 @@ Store listing text, categories and ratings: [`store/listing.md`](store/listing.m
 ## Privacy
 
 No ads, no analytics, no accounts, no network, no permissions. Progress is stored only on the device
-(SharedPreferences). Privacy policy: https://sameer348.github.io/FOOD-HUNT-GAME/privacy-policy.html
+(SharedPreferences). Privacy policy: https://sameer348.github.io/FOOD-HUNT-GAME/privacy-policy.html ([PDF](docs/privacy-policy.pdf))
 Contact: jaanzunair18@gmail.com
 
 ## Tech
